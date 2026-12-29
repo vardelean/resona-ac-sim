@@ -1,0 +1,24 @@
+{
+  "controllerVersion": "1.0.0",
+  "enabled": true,
+  "entries": {
+    "web": "web/index.html"
+  },
+  "entry": "web/index.html",
+  "format": "clcontrol",
+  "id": "org.vard.ac-sim-app.controller",
+  "interfaces": [
+    "web"
+  ],
+  "name": "AC Sim",
+  "permissions": [
+    "midi"
+  ],
+  "target": {
+    "appId": "org.vard.ac-sim-app",
+    "appName": "AC Sim",
+    "appVersion": "1.0.0",
+    "protocolVersion": 1
+  },
+  "version": 1
+}
