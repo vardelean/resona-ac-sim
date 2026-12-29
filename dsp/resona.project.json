@@ -1,0 +1,16 @@
+{
+  "name": "AC Sim",
+  "id": "org.vard.ac-sim",
+  "version": "1.0.0",
+  "api": 1,
+  "description": "Acoustic guitar simulator for humbucker and single-coil pickups, with three acoustic bodies, a peak limiter, a chorus and a light reverb.",
+  "sources": [
+    "src/dsp.cpp",
+    "src/filters.cpp",
+    "src/body.cpp",
+    "src/chorus.cpp",
+    "src/reverb.cpp",
+    "src/ui.cpp",
+    "src/main.cpp"
+  ]
+}

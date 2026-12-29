@@ -1,0 +1,11 @@
+{
+  "name": "AC Sim",
+  "id": "org.vard.ac-sim-app",
+  "version": "1.0.0",
+  "api": 1,
+  "description": "Turns RESONA BOX into a dedicated acoustic guitar simulator for electric guitars: eight presets, large controls, MIDI (Program Change picks the preset, CCs set the controls) and a web editor. Needs the AC Sim Sound Module.",
+  "kind": "app",
+  "sources": [
+    "src/app.cpp"
+  ]
+}
